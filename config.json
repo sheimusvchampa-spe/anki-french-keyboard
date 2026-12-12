@@ -1,0 +1,21 @@
+{
+    "teclado_oculto": false, 
+    "atajos": {
+        "Digit1": "é",
+        "Digit2": "è",
+        "Digit3": "ê",
+        "Digit4": "ë",
+        "Digit5": "à",
+        "Digit6": "â",
+        "Digit7": "î",
+        "Digit8": "ï",
+        "Digit9": "ô",
+        "Digit0": "ù",
+        "KeyC": "ç",
+        "KeyO": "œ",
+        "KeyU": "û",
+        "KeyW": "ü",
+        "KeyY": "ÿ",
+        "KeyQ": "æ"
+    }
+}

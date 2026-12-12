@@ -1,0 +1,40 @@
+/*
+Copyright (c) 2026 Samuel Vargas
+SPDX-License-Identifier: AGPL-3.0-or-later
+*/
+
+#french-keyboard:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(8, 36px);
+    justify-content: center;
+    gap: 6px;
+    margin: 12px auto;
+}
+.french-char {
+    box-sizing: border-box;
+    width: 36px;
+    min-width: 36px;
+    height: 36px;
+    padding: 0;
+    margin: 0;
+    font-size: 18px;
+    border-radius: 6px;
+    border: 1px solid gray;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+.french-char:hover {
+    background-color: rgba(128, 128, 128, 0.2);
+}
+#french-shift {
+    grid-column: 4 / 6;
+    margin: 0;
+    padding: 4px;
+    cursor: pointer;
+}
+
+#french-shift[aria-pressed="true"] {
+    background-color: #2563eb;
+    color: white;
+}
