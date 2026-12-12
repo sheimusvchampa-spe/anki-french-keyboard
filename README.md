@@ -1,5 +1,9 @@
 # 🇫🇷 Anki French Keyboard
 
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![License](https://img.shields.io/badge/license-AGPL--3.0-green)
+![Platform](https://img.shields.io/badge/platform-Anki%20Desktop-orange)
+
 **Version 1.0.0**
 
 A lightweight Anki add-on that makes typing French 
@@ -21,7 +25,14 @@ special characters easier during flashcard reviews.
 
 ### AnkiWeb
 
-AnkiWeb download code: Pending publication.
+**AnkiWeb download code: `849397378`**
+
+[Download from AnkiWeb](https://ankiweb.net/shared/info/849397378)
+
+1. Open Anki Desktop.
+2. Go to Tools > Add-ons > Get Add-ons.
+3. Enter the code `849397378`.
+4. Restart Anki.
 
 ### Manual installation
 
@@ -61,7 +72,8 @@ Tools > Add-ons > Anki French Keyboard > Config
 
 ## Compatibility
 
-- Windows: Tested.
+- Windows: Tested on Anki 26.09.5 (Qt6).
+- Minimum supported Anki version: 26.09.5.
 - macOS: Not tested.
 - Linux: Not tested.
 - AnkiDroid: Not supported.
