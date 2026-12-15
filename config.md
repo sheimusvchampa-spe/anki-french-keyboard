@@ -48,3 +48,12 @@ with:
 
 Use the Restore Defaults button in the configuration
 window to recover the original settings.
+
+## Version 1.1.0
+
+- Alt + L: l’
+- Alt + Shift + L: L’
+
+Existing configurations are automatically migrated.
+Custom keyboard shortcuts are preserved.
+If Alt + L is already assigned, the existing assignment is retained.

@@ -9,12 +9,25 @@ ruta = Path(__file__).parent
 javascript = (ruta / "keyboard.js").read_text(encoding="utf-8")
 plantilla = (ruta / "keyboard.html").read_text(encoding="utf-8")
 estilos = (ruta / "keyboard.css").read_text(encoding="utf-8")
+def obtener_configuracion():
+    configuracion = mw.addonManager.getConfig(__name__)
 
+    if not configuracion.get("migracion_1_1_0", False):
+        atajos = configuracion["atajos"]
+
+        if "l’" not in atajos.values():
+            atajos.setdefault("KeyL", "l’")
+
+        configuracion["migracion_1_1_0"] = True
+
+        mw.addonManager.writeConfig(__name__, configuracion)
+
+    return configuracion
 def mostrar_teclado(html, card, context):
 
     if context == "reviewQuestion":
 
-        caracteres = "àâæçéèêëîïôœùûüÿ"
+        caracteres = list("àâæçéèêëîïôœùûüÿ") + ["l’"]
         botones = ""
 
         for caracter in caracteres:
@@ -30,7 +43,7 @@ def mostrar_teclado(html, card, context):
         html += f"<style>{estilos}</style>"
         html += plantilla.replace("<!-- BOTONES -->", botones)
 
-        configuracion = mw.addonManager.getConfig(__name__)
+        configuracion = obtener_configuracion()
         atajos = json.dumps(configuracion["atajos"]).replace("<", "\\u003c")
         oculto = json.dumps(configuracion.get("teclado_oculto", False))
         html += f"<script>{javascript}\nconfigurarAtajos({atajos});\nestablecerVisibilidad({oculto});</script>"

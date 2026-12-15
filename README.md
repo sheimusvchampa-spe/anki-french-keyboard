@@ -1,25 +1,27 @@
 # 🇫🇷 Anki French Keyboard
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.1.0-blue)
 ![License](https://img.shields.io/badge/license-AGPL--3.0-green)
 ![Platform](https://img.shields.io/badge/platform-Anki%20Desktop-orange)
 
-**Version 1.0.0**
+**Version 1.1.0**
 
 A lightweight Anki add-on that makes typing French 
 special characters easier during flashcard reviews.
 
 ## Features
 
-- Virtual keyboard with 16 French special characters.
+- Virtual keyboard with 16 French special characters and the l’ contraction.
 - Uppercase and lowercase support.
-- 32 keyboard shortcut combinations.
+- 34 keyboard shortcut combinations.
 - Customizable keyboard shortcuts.
 - Collapsible virtual keyboard.
 - Persistent keyboard visibility preferences.
 - Character insertion at the cursor position.
 - Support for replacing selected text.
 - Compact interface.
+- Automatic configuration migration from v1.0.0.
+- Preservation of existing custom keyboard shortcuts.
 
 ## Installation
 
@@ -63,6 +65,7 @@ special characters easier during flashcard reviews.
 | Alt + W  | ü | Ü |
 | Alt + Y  | ÿ | Ÿ |
 | Alt + Q  | æ | Æ |
+| Alt + L | l’ | L’ |
 
 ## Configuration
 
